@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VivoSigBypass</string>
+    <string name="module_desc">Permite downgrade și instalarea aplicațiilor de sistem cu semnătură diferită pe Vivo OriginOS 6 (Android 16 / PD2453C)</string>
+</resources>
